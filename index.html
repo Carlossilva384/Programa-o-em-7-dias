@@ -5,86 +5,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
     <title>TechStore</title>
 </head>
 
 <body>
-    <!--cabeçalho  -->
+    <!-- Cabeçalho -->
     <header>
         <div class="logo">
             <i class="fa-solid fa-bolt"></i>
             <h1>TechStore</h1>
         </div>
         <div class="search-container">
-            <input placeholder="Buscar Produtos... " class="search-input">
+            <input placeholder="Buscar Produtos..." class="search-input">
             <i class="fa-solid fa-magnifying-glass"></i>
         </div>
     </header>
+    
     <!-- Menu superior -->
     <div class="categories-container">
         <nav class="categories-bar">
-            <button class="category-btn active" data-category="all">
+            <button class="category-btn active" data-category="all" aria-label="Ver todos os produtos">
                 <i class="fa-solid fa-globe"></i>
                 Todos
             </button>
 
-            <button class="category-btn" data-category=" smartphones">
+            <button class="category-btn" data-category="smartphones" aria-label="Ver smartphones">
                 <i class="fa-solid fa-mobile-retro"></i>
                 Smartphones
             </button>
 
-            <button class="category-btn" data-category=" laptops">
+            <button class="category-btn" data-category="laptops" aria-label="Ver laptops">
                 <i class="fa-solid fa-laptop"></i>
                 Notebooks
             </button>
 
-            <button class="category-btn" data-category=" headphones">
+            <button class="category-btn" data-category="headphones" aria-label="Ver fones de ouvido">
                 <i class="fa-solid fa-headphones"></i>
                 Fones
             </button>
 
-            <button class="category-btn" data-category=" accessories">
+            <button class="category-btn" data-category="accessories" aria-label="Ver acessórios">
                 <i class="fa-solid fa-keyboard"></i>
                 Acessórios
             </button>
 
-            <button class="category-btn" data-category=" smarwatch">
+            <button class="category-btn" data-category="smartwatch" aria-label="Ver smartwatches">
                 <i class="fa-solid fa-clock"></i>
                 Smartwatches
             </button>
-
         </nav>
-
-
     </div>
+
     <!-- Hero -->
     <section class="hero-section">
-        <h2>Black Friday antecipada !</h2>
+        <h2>Black Friday antecipada!</h2>
         <p>Até 50% de desconto em produtos selecionados</p>
-
     </section>
 
     <!-- Itens -->
-
     <main class="products">
         <div class="products-container">
-            
-            
+            <!-- Aqui vão os produtos -->
         </div>
-
     </main>
-    <!-- Rodapé -->
 
+    <!-- Rodapé -->
     <footer>
         <p>2026 - TechStore. Todos os Direitos Reservados</p>
     </footer>
 
+    <script src="scripts.js" defer></script> <!-- Adicionei 'defer' aqui -->
 </body>
-<script src="scripts.js">
-
-    </script>
 
 </html>
